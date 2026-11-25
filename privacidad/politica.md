@@ -1,45 +1,51 @@
 # Política de privacidad de Fake Wallet
 
-Última actualización: 6 de noviembre de 2026.
+Última actualización: 25 de noviembre de 2026.
 
 ## Responsable y contacto
 
-El responsable de Fake Wallet es Eduardo Martínez Palomino. Para consultas de privacidad o solicitudes relacionadas con tus datos, escribe a [edugproduce@gmail.com](mailto:edugproduce@gmail.com).
+El responsable de Fake Wallet es Eduardo Martínez Palomino. Para consultas de privacidad o para ejercer tus derechos, escribe a [edugproduce@gmail.com](mailto:edugproduce@gmail.com).
 
 ## Qué hace la app
 
-Fake Wallet simula una cartera de criptomonedas. Los precios, el dinero y las operaciones son ficticios. No se realizan pagos, compras reales, depósitos ni transferencias de criptomonedas. La app no requiere crear una cuenta.
+Fake Wallet simula una cartera de criptomonedas. Los precios, el saldo y las operaciones son ficticios. La app funciona sin crear una cuenta de Fake Wallet. Si contratas Premium, el único cargo real es el de la suscripción a través de Apple.
 
 ## Datos guardados en tu dispositivo
 
-El saldo simulado, los activos, el historial de operaciones y las preferencias de la app se guardan localmente. No enviamos tu cartera a Firebase. Restablecer la cartera borra su historial local y restaura la demostración; no elimina datos ya enviados a los servicios de medición.
+La app guarda las preferencias, el saldo y los activos simulados, las aportaciones, el historial y las valoraciones que sirven para calcular el resumen semanal. Si personalizas el perfil, guarda el nombre elegido y una copia reducida de la foto, sin copiar los metadatos de la imagen original. Usamos estos datos para mostrar tu cartera, personalizarla y calcular el resumen en el dispositivo. La app no envía el nombre, la foto, el saldo, las aportaciones, el historial ni los datos del resumen a Firebase o AdMob.
+
+Puedes borrar el perfil desde Ajustes → Perfil y restablecer la cartera desde Ajustes. Restablecer la cartera borra los movimientos y valoraciones locales de la cartera y restaura la demostración. Al caducar Premium, la app conserva tus datos locales y suspende el acceso a las prestaciones Premium. El almacenamiento de la app puede formar parte de las copias de seguridad de iOS, incluidas las de iCloud si las has activado. Puedes gestionar esas copias desde los ajustes del sistema. Restaurar una suscripción por sí solo no transfiere el perfil ni la cartera. [Copias de seguridad de iCloud](https://support.apple.com/es-es/108770).
+
+## Suscripción Premium y comprobación de actualizaciones
+
+Apple procesa la compra, el cobro, la renovación y la restauración de la suscripción de acuerdo con su política. La app consulta en StoreKit los productos y las transacciones de Premium para comprobar qué prestaciones te corresponden. Fake Wallet no recibe los datos de tu tarjeta ni las credenciales de tu Cuenta de Apple. [Política de privacidad de Apple](https://www.apple.com/es/legal/privacy/).
+
+Al abrir la app o volver a ella, consultamos el catálogo público de Apple para comprobar si hay una versión nueva disponible en tu país de App Store. Comparamos la versión instalada en el dispositivo. La consulta no incluye tu cartera ni tus operaciones. Si hay una versión nueva compatible con tu dispositivo, es necesario actualizar para continuar.
+
+## Anuncios y opciones publicitarias
+
+Cuando la publicidad está habilitada, Mercado puede mostrar un banner de Google AdMob a usuarios sin Premium. La app usa Google User Messaging Platform (UMP) para comprobar y, cuando corresponda, recabar y actualizar las preferencias de privacidad publicitaria. Puedes revisarlas en Ajustes → Privacidad → Opciones de privacidad publicitaria cuando esa opción esté disponible. Donde se exige consentimiento para publicidad o almacenamiento publicitario, puedes cambiar o retirar tu elección mediante el formulario de Google. Con Premium activo, la app omite el banner y las solicitudes de anuncios.
+
+La app solicita anuncios no personalizados. No solicita permiso de seguimiento de Apple ni usa los eventos de Firebase para personalizar anuncios. Según la configuración, la región y tus preferencias, Google puede tratar la dirección IP y la ubicación aproximada derivada de la conexión, identificadores técnicos, información del dispositivo, anuncios mostrados, interacciones y datos de diagnóstico o rendimiento. Los utiliza para mostrar y medir los anuncios, operar el servicio y prevenir tráfico no válido. Los anuncios no personalizados pueden implicar almacenamiento o lectura de identificadores técnicos. La app no pide acceso a la ubicación del dispositivo para la publicidad. [Datos de Google Mobile Ads](https://developers.google.com/admob/ios/privacy/data-disclosure), [uso de datos por Google en apps asociadas](https://policies.google.com/technologies/partner-sites).
+
+Si decides reportar un anuncio, puedes abrir un correo con información del anuncio, como su identificador de respuesta cuando esté disponible. Tú decides qué incluir y si lo envías. Usamos el reporte para investigar el anuncio y responderte si procede.
 
 ## Estadísticas de uso
 
-Utilizamos Google Analytics para Firebase para conocer el uso de la app: sesiones, pantallas visitadas, finalización de la bienvenida, operaciones simuladas completadas (solo compra o venta) y restablecimientos de cartera. La recopilación se activa automáticamente al iniciar la aplicación. El SDK también puede registrar primeras aperturas, interacción, versión de la app, sistema operativo, características del dispositivo, identificadores de la instalación y datos geográficos aproximados derivados de la conexión. No solicitamos permisos de ubicación precisa.
-
-Estos datos son seudónimos: permiten distinguir instalaciones, pero no añadimos nombres, correos, identificadores de cuenta, saldos, cantidades, monedas compradas ni texto introducido por el usuario a los eventos. El envío se realiza cuando la conexión y el servicio lo permiten. Una descarga sin apertura no genera un evento de uso de la app.
+Utilizamos Google Analytics para Firebase para conocer el uso de la app. Registra sesiones, pantallas visitadas, finalización de la bienvenida, operaciones simuladas completadas (solo compra o venta) y restablecimientos de cartera. También puede registrar la primera apertura, datos de interacción, características del dispositivo, versión de la app y del sistema, identificadores de instalación y ubicación aproximada derivada de la conexión. La integración de Analytics excluye el identificador publicitario IDFA.
 
 ## Informes de errores
 
-Utilizamos Firebase Crashlytics para investigar cierres inesperados y fallos. La recopilación se activa automáticamente al iniciar la aplicación. Puede recibir trazas de ejecución, versión de la app y del sistema, características y estado técnico del dispositivo, fecha del fallo e identificadores de la instalación. Los eventos de uso pueden acompañar al informe para explicar qué ocurrió antes del fallo. No añadimos tu cartera, nombres ni correos a estos informes.
+Utilizamos Firebase Crashlytics para investigar cierres y fallos. Puede recibir trazas de ejecución, fecha del fallo, versión de la app y del sistema, características y estado técnico del dispositivo e identificadores de la instalación. Los eventos de uso pueden acompañar a un informe para ayudar a diagnosticar el fallo.
 
-## Funcionamiento de la recopilación
-
-La aplicación inicia estos servicios sin mostrar una solicitud de autorización ni ofrecer interruptores para desactivarlos dentro de la app. Puedes consultar esta política desde Ajustes. Los SDK pueden conservar temporalmente eventos e informes en el dispositivo hasta enviarlos; los informes de cierre suelen enviarse al volver a abrir la aplicación.
-
-Restablecer la cartera o desinstalar la app no elimina automáticamente los datos que ya hayan recibido Google Analytics o Firebase. Para consultas o solicitudes de acceso, oposición o supresión, contacta con el responsable; al no existir una cuenta, puede ser necesaria información adicional para localizar una instalación concreta.
+Analytics y Crashlytics se activan automáticamente al iniciar la app. Las opciones publicitarias de UMP se aplican a los anuncios y son independientes de la medición y los informes de errores. Los SDK de Firebase pueden guardar temporalmente eventos e informes en el dispositivo y enviarlos cuando haya conexión. Los informes de cierre suelen enviarse al volver a abrir la app. [Privacidad y seguridad de Firebase](https://firebase.google.com/support/privacy), [privacidad de Google Analytics](https://support.google.com/analytics/answer/6004245).
 
 ## Proveedores, conservación y transferencias
 
-Google proporciona Google Analytics y Firebase Crashlytics. Los datos se procesan conforme a las condiciones y controles de cada servicio y pueden tratarse fuera de tu país, incluido Estados Unidos. Las condiciones de Google describen las garantías aplicables a las transferencias internacionales. Conservamos la información de medición durante los plazos configurados o establecidos por estos servicios; la información agregada puede tener plazos distintos. Los datos locales permanecen en el dispositivo hasta su borrado o la eliminación de los datos de la app.
+Google presta los servicios de publicidad, preferencias publicitarias, estadísticas y diagnóstico. Apple gestiona las compras y, si activas las copias de seguridad de iCloud, los datos incluidos en esas copias. Los proveedores pueden tratar datos fuera de tu país, incluido Estados Unidos, de acuerdo con sus condiciones y mecanismos de transferencia internacional. Los plazos de conservación dependen del servicio, del tipo de dato y de su configuración. Los datos agregados pueden tener plazos distintos. Las preferencias publicitarias se conservan para recordar tu elección y pueden volver a solicitarse si caducan o cambian las condiciones. [Privacidad de Google](https://policies.google.com/privacy), [garantías de transferencia de Google](https://policies.google.com/privacy/frameworks).
 
-Consulta la [información de privacidad y seguridad de Firebase](https://firebase.google.com/support/privacy), la [información de Google Analytics](https://support.google.com/analytics/answer/6004245) y la [política de privacidad de Google](https://policies.google.com/privacy).
+Los datos locales permanecen en el dispositivo hasta que se borren desde la app o se eliminen los datos de la app. El borrado local no elimina copias de seguridad anteriores ni datos ya recibidos por los proveedores. Conservamos los mensajes de soporte y los reportes el tiempo necesario para atenderlos y cumplir las obligaciones aplicables.
 
-## Publicidad y seguimiento
+## Tus derechos
 
-Esta integración utiliza Analytics sin compatibilidad con el identificador publicitario IDFA. No solicitamos ese identificador, no activamos personalización de anuncios y no utilizamos estos eventos para publicidad entre aplicaciones. Firebase y Analytics siguen utilizando identificadores técnicos de instalación para la medición y el diagnóstico.
-
-## Derechos y cambios
-
-Según la normativa aplicable y cuando proceda, puedes solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad escribiendo al contacto indicado. También puedes presentar una reclamación ante la autoridad de protección de datos competente; en España, la Agencia Española de Protección de Datos. Actualizaremos esta política cuando cambien las funciones o los tratamientos descritos.
+Según la normativa aplicable, puedes solicitar información y acceso, rectificación, supresión, limitación, portabilidad u oponerte a determinados tratamientos. Si un tratamiento se basa en tu consentimiento, puedes retirarlo sin afectar al tratamiento anterior a la retirada. Escribe al correo de contacto indicado arriba. Como la app no exige una cuenta, puede ser necesaria información adicional para localizar los datos de una instalación. También puedes reclamar ante la autoridad competente. En España, es la [Agencia Española de Protección de Datos](https://www.aepd.es/) y en Brasil, la [Autoridade Nacional de Proteção de Dados](https://www.gov.br/anpd/pt-br).
