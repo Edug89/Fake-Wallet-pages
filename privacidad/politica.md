@@ -1,6 +1,6 @@
 # Política de privacidad de Fake Wallet
 
-Última actualización: 25 de noviembre de 2026.
+Última actualización: 27 de noviembre de 2026.
 
 ## Responsable y contacto
 
@@ -24,7 +24,7 @@ Al abrir la app o volver a ella, consultamos el catálogo público de Apple para
 
 ## Anuncios y opciones publicitarias
 
-Cuando la publicidad está habilitada, Mercado puede mostrar un banner de Google AdMob a usuarios sin Premium. La app usa Google User Messaging Platform (UMP) para comprobar y, cuando corresponda, recabar y actualizar las preferencias de privacidad publicitaria. Puedes revisarlas en Ajustes → Privacidad → Opciones de privacidad publicitaria cuando esa opción esté disponible. Donde se exige consentimiento para publicidad o almacenamiento publicitario, puedes cambiar o retirar tu elección mediante el formulario de Google. Con Premium activo, la app omite el banner y las solicitudes de anuncios.
+Cuando la publicidad está habilitada, la app puede mostrar un anuncio a pantalla completa de Google AdMob a los usuarios sin Premium al volver a Mercado tras una compra o venta simulada. La app usa Google User Messaging Platform (UMP) para comprobar y, cuando corresponda, recabar y actualizar las preferencias de privacidad publicitaria. Puedes revisarlas en Ajustes → Política de privacidad → Opciones de privacidad publicitaria cuando esa opción esté disponible. Donde se exige consentimiento para publicidad o almacenamiento publicitario, puedes cambiar o retirar tu elección mediante el formulario de Google. Con Premium activo, la app omite los anuncios y las solicitudes publicitarias.
 
 La app solicita anuncios no personalizados. No solicita permiso de seguimiento de Apple ni usa los eventos de Firebase para personalizar anuncios. Según la configuración, la región y tus preferencias, Google puede tratar la dirección IP y la ubicación aproximada derivada de la conexión, identificadores técnicos, información del dispositivo, anuncios mostrados, interacciones y datos de diagnóstico o rendimiento. Los utiliza para mostrar y medir los anuncios, operar el servicio y prevenir tráfico no válido. Los anuncios no personalizados pueden implicar almacenamiento o lectura de identificadores técnicos. La app no pide acceso a la ubicación del dispositivo para la publicidad. [Datos de Google Mobile Ads](https://developers.google.com/admob/ios/privacy/data-disclosure), [uso de datos por Google en apps asociadas](https://policies.google.com/technologies/partner-sites).
 

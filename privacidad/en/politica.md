@@ -1,6 +1,6 @@
 # Fake Wallet Privacy Policy
 
-Last updated: November 25, 2026.
+Last updated: November 27, 2026.
 
 ## Controller and contact
 
@@ -24,7 +24,7 @@ When you open or return to the app, we query Apple’s public catalog to check f
 
 ## Advertising and privacy options
 
-When advertising is enabled, Market can display a Google AdMob banner for users without Premium. The app uses Google User Messaging Platform (UMP) to check and, where applicable, collect and update your ad privacy choices. You can review them in Settings → Privacy → Ad privacy options when available. Where consent is required for advertising or advertising storage, you can change or withdraw your choice through Google's form. When Premium is active, the app skips the banner and ad requests.
+When advertising is enabled, the app may show a full-screen Google AdMob ad to users without Premium when they return to Market after a simulated trade. The app uses Google User Messaging Platform (UMP) to check and, where applicable, collect and update your ad privacy choices. You can review them in Settings → Privacy Policy → Ad privacy options when available. Where consent is required for advertising or advertising storage, you can change or withdraw your choice through Google's form. When Premium is active, the app skips ads and ad requests.
 
 The app requests non-personalized ads. It does not request Apple’s tracking permission or use Firebase events to personalize ads. Depending on configuration, region, and your choices, Google may process IP address and approximate location inferred from your connection, technical identifiers, device details, ads shown, interactions, and diagnostics or performance data. It uses them to serve and measure ads, operate the service, and prevent invalid traffic. Non-personalized ads may still involve storing or accessing technical identifiers. The app does not request access to device location for advertising. [Google Mobile Ads data](https://developers.google.com/admob/ios/privacy/data-disclosure), [Google’s use of data from partner apps](https://policies.google.com/technologies/partner-sites).
 
